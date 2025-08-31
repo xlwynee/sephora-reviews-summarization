@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+datasets
+evaluate
+nltk
+transformers==4.41.0
+torch
+rouge-score
+sacrebleu
