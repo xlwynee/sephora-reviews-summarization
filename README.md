@@ -47,7 +47,7 @@ We fine-tuned and compared multiple summarization models:
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/sephora-reviews-summarization.git
+git clone https://github.com/xlwynee/sephora-reviews-summarization.git
 cd sephora-reviews-summarization
 pip install -r requirements.txt
 ```
@@ -55,7 +55,7 @@ pip install -r requirements.txt
 ---
 
 ## How to Run
-1. Open `Merged_NLP_Project_Final.ipynb` in Jupyter Notebook or Google Colab.  
+1. Open `sephora-reviews-summarization.ipynb` in Jupyter Notebook or Google Colab.  
 2. Run the cells step by step:
    - Data preparation  
    - Model training  
